@@ -27,7 +27,7 @@ Open `index.html` in a modern browser.
 
 ## 👨‍💻 Author
 
-Built by [Saurabh Singh](https://github.com/Kachhawah) · [@ekaurduniya](https://www.instagram.com/ekaurduniya/)
+Built by [Saurabh Singh](https://github.com/shaurabhbuilds) · [@ekaurduniya](https://www.instagram.com/ekaurduniya/)
 
 ---
 
